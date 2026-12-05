@@ -125,3 +125,4 @@ Foundation Level in Programming and Data Science completed.
 - GitHub: github.com/kajalofficail43-dev
   I'm open to QA Engineer, Manual Testing, Software Testing, and Quality Engineering internship or fresher opportunities.
   ⭐ I believe quality is not a guess. It is the result of systematic testing and clear evidence.
+# Kajal QA Portfolio
